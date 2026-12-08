@@ -1,0 +1,1 @@
+-keep class com.uniattend.nfc.data.entity.** { *; }
